@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="Sketch of a weather app">
+  <rect width="600" height="340" fill="#8a5a1f"/>
+  <rect x="60" y="50" width="480" height="240" fill="#ffffff"/>
+  <rect x="60" y="50" width="480" height="36" fill="#333333"/>
+  <rect x="90" y="115" width="220" height="18" fill="#8a5a1f"/>
+  <rect x="90" y="150" width="400" height="10" fill="#cccccc"/>
+  <rect x="90" y="172" width="340" height="10" fill="#cccccc"/>
+  <rect x="90" y="210" width="110" height="55" fill="#e3e8ef"/>
+  <rect x="220" y="210" width="110" height="55" fill="#e3e8ef"/>
+  <rect x="350" y="210" width="110" height="55" fill="#e3e8ef"/>
+</svg>

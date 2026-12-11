@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Shivraj Kadam</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Shivraj Kadam</a>
+      <button class="menu-btn" id="menu-btn" aria-label="Open menu">Menu</button>
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1>Contact Me</h1>
+        <p>You can contact me using the details below or send a message using the form.</p>
+
+        <div class="contact-layout">
+          <div class="contact-info">
+            <h2>My Details</h2>
+            <p><strong>Email:</strong> <a href="mailto:shivrajkadam1969@gmail.com">shivrajkadam1969@gmail.com</a></p>
+            <p><strong>GitHub:</strong> <a href="https://github.com/shivkadam13" target="_blank" rel="noopener">github.com/shivkadam13</a></p>
+            <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/shivraj-kadam-5a6562417" target="_blank" rel="noopener">linkedin.com/in/shivraj-kadam-5a6562417</a></p>
+          </div>
+
+          <div class="contact-form">
+            <h2>Send a Message</h2>
+            <form id="contact-form" novalidate>
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name">
+              <p class="error" id="name-error"></p>
+
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com">
+              <p class="error" id="email-error"></p>
+
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Write your message here"></textarea>
+              <p class="error" id="message-error"></p>
+
+              <button class="btn" type="submit">Send</button>
+              <p class="success" id="form-status"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><a href="index.html">Home</a> | <a href="about.html">About</a> | <a href="projects.html">Projects</a> | <a href="contact.html">Contact</a></p>
+      <p>
+        <a href="https://github.com/shivkadam13" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/shivraj-kadam-5a6562417" target="_blank" rel="noopener">LinkedIn</a>
+      </p>
+      <p>&copy; <span id="year">2026</span> Shivraj Kadam. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
